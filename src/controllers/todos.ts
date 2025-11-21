@@ -1,5 +1,5 @@
 import type { Request, Response, NextFunction } from 'express';
-import { Todo } from '../models/todo.js'
+import { Todo } from '../modules/todo.js'
 
 const todos: Todo[] = []
 

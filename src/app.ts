@@ -1,6 +1,6 @@
 import express from 'express';
 import type { Request, Response, NextFunction } from 'express';
-import todoRoutes from "../routes/todos.js"
+import todoRoutes from "/routes/todos.ts"
 
 const app = express()
 app.use(express.json())

@@ -1,4 +1,4 @@
-import { Todo } from '../models/todo.js';
+import { Todo } from '../modules/todo.js';
 const todos = [];
 export const createTodo = (req, res, next) => {
     try {
